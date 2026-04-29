@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#1C2B52"
+    android:padding="16dp"
+    android:layout_marginBottom="10dp">
+
+    <!-- Name and Match % -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="4dp">
+
+        <TextView
+            android:id="@+id/tvMatchName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Name"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvMatchPercent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0% Match"
+            android:textColor="#4ADE80"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Course / Year -->
+    <TextView
+        android:id="@+id/tvMatchCourse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Course · Year"
+        android:textColor="#AAAAAA"
+        android:textSize="12sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Skills -->
+    <TextView
+        android:id="@+id/tvSkillOffered"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Offers: "
+        android:textColor="#CCCCCC"
+        android:textSize="13sp"
+        android:layout_marginBottom="2dp" />
+
+    <TextView
+        android:id="@+id/tvSkillWanted"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wants: "
+        android:textColor="#CCCCCC"
+        android:textSize="13sp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Request Swap Button -->
+    <Button
+        android:id="@+id/btnRequestSwap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Request Swap"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2563EB"
+        android:padding="10dp" />
+
+</LinearLayout>

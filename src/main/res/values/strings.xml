@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkillSwap</string>
+    <string name="login_title">Welcome back!</string>
+    <string name="login_subtitle">Log in to learn &amp; grow</string>
+    <string name="register_title">Join the network!</string>
+    <string name="register_subtitle">Unlock your potential</string>
+    <string name="explore_title">Explore Skills</string>
+    <string name="btn_login">LOG IN</string>
+    <string name="btn_register">REGISTER</string>
+    <string name="btn_request_swap">Request Swap</string>
+    <string name="hint_email">University Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_search">Search skills, people, topics…</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="register_now">Register now</string>
+    <string name="already_have_account">Already have an account? </string>
+    <string name="login_now">Login now</string>
+</resources>
